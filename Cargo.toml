@@ -1,0 +1,17 @@
+[package]
+name = "Diplocar-pong"
+version = "0.1.0"
+edition = "2024"
+description = "NeverWeather's pong clone REWRITTEN IN RUST"
+readme = "README.md"
+repository = "https://github.com/charlesjchai/Diplocar-pong"
+license = "MIT"
+
+# UNNECESSARY OVERHEAD
+[profile.release]
+panic = "abort"
+lto = "thin"
+strip = "symbols"
+
+[dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
