@@ -9,9 +9,10 @@ license = "MIT"
 
 # UNNECESSARY OVERHEAD
 [profile.release]
-panic = "abort"
-lto = "thin"
-strip = "symbols"
+#panic = "abort"
+#lto = "thin"
+#strip = "symbols"
 
 [dependencies]
 macroquad = { version = "0.4", features = ["audio"] }
+rand = "0.10"
